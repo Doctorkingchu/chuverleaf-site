@@ -1,8 +1,11 @@
 {
-  "latest": "1.6.6",
-  "url": "https://drive.google.com/uc?export=download&id=1vDDOY014HGgvEZmF0LeOUt2k1bZlc_AK",
-  "download_win": "https://drive.google.com/uc?export=download&id=1vDDOY014HGgvEZmF0LeOUt2k1bZlc_AK",
-  "download_mac": "https://drive.google.com/uc?export=download&id=16vqMMqH155C5iITcYpXkOhnXW9ucUfLV",
-  "notes": "설치기 하나로 끝(관리자 권한 불필요) · 처음 켤 때 Node.js·Claude Code·Codex·Gemini CLI 를 알아서 준비 · 스킬·명령마다 어느 AI 에서 되는지 C·X·G 표시와 세 AI 명령 대조표 · 🔌 플러그인 탭(Context7·Playwright·GitHub·Supabase 등) · 스킬 ❓ 설명과 사용 예시 · Enter 규칙 통일 · Word·PDF·엑셀 스킬의 파이썬을 자동 준비 · https 다운로드 실패·한글 깨짐·Node 없음 오진·Codex 캐시 오류 수정 · 스킬 32종.",
-  "installer_win": ""
+  "latest": "1.6.7",
+  "url": "https://drive.google.com/uc?export=download&id=1hk-DnA_nRwTpQ36m8i7fqy6Be8niaDMb",
+  "download_win": "https://drive.google.com/uc?export=download&id=1hk-DnA_nRwTpQ36m8i7fqy6Be8niaDMb",
+  "download_mac": "https://drive.google.com/uc?export=download&id=1_OiGZ9D8PP_IdtW462AwjTfSehU08Qeo",
+  "notes": "새 버전은 버튼 하나로 받아 다음에 켤 때 교체 · 상단 한 줄 정리와 ⚙ 메뉴 · AI 도구 준비하기 버튼 하나(프록시·미러·폴백) · AI 패널이 세션·모델·노력을 먼저 묻고 대화를 기록 · 치트키 13개(⚡) · 터미널 여러 개 좌우 탭 · 칩 길게 눌러 순서 바꾸기 · 양식 검색과 분야별 저널 75종 · 국내 대학 45곳 학위논문 양식 · Beamer 프리셋 카탈로그 · HTML·아티팩트 미리보기(격리) · 그림 보기와 AI 로 고치기(되돌리기·원본 보호) · 영어판 한글 0건, 세 화면 모드 동일.",
+  "installer_win": "",
+  "sha256_win": "194da008da12573ec4b74c89d5ec7e60de738f95b1b92493234893428bc4c188",
+  "sha256_mac": "873eb39b71be3e0720181188a4fbb8e228e3a76f34d9c53f9a781385841b2827",
+  "sha256_installer_win": "2e59c7a7085c34ab624a6154ad7fa109a2b83ae7769291f22c81578a29806287"
 }
