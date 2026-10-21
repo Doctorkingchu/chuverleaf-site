@@ -1,11 +1,13 @@
 {
-  "latest": "1.6.7",
-  "url": "https://drive.google.com/uc?export=download&id=1hk-DnA_nRwTpQ36m8i7fqy6Be8niaDMb",
-  "download_win": "https://drive.google.com/uc?export=download&id=1hk-DnA_nRwTpQ36m8i7fqy6Be8niaDMb",
-  "download_mac": "https://drive.google.com/uc?export=download&id=1_OiGZ9D8PP_IdtW462AwjTfSehU08Qeo",
-  "notes": "새 버전은 버튼 하나로 받아 다음에 켤 때 교체 · 상단 한 줄 정리와 ⚙ 메뉴 · AI 도구 준비하기 버튼 하나(프록시·미러·폴백) · AI 패널이 세션·모델·노력을 먼저 묻고 대화를 기록 · 치트키 13개(⚡) · 터미널 여러 개 좌우 탭 · 칩 길게 눌러 순서 바꾸기 · 양식 검색과 분야별 저널 75종 · 국내 대학 45곳 학위논문 양식 · Beamer 프리셋 카탈로그 · HTML·아티팩트 미리보기(격리) · 그림 보기와 AI 로 고치기(되돌리기·원본 보호) · 영어판 한글 0건, 세 화면 모드 동일.",
+  "latest": "1.6.8",
+  "build": 6,
+  "url": "https://drive.google.com/uc?export=download&id=1EENrgP8TEcFMkTR-unIEPYO1doYu3T4M",
+  "download_win": "https://drive.google.com/uc?export=download&id=1EENrgP8TEcFMkTR-unIEPYO1doYu3T4M",
+  "download_mac": "https://drive.google.com/uc?export=download&id=1cX0clTTlHTE_-xdf0ij9hl2wFMtUW6ka",
+  "notes": "빌드 6: 설명 글만 고침 — AI 폴더 튜토리얼과 사용설명서가 '선택한 작업 폴더' 규칙을 말합니다. 빌드 5: 선택한 작업 폴더가 AI·터미널의 기본 위치. 작업 탭 전환에 터미널이 따라가며, AI 시작 질문·입력·설정·대화·응답을 탭별로 보존. AI 패널을 켠 채 새로고침하는 경로도 수정. 빌드 4: 여러 작업 탭의 TeX 열기·저장·미리보기 동기화, 잠긴 PDF의 컴파일 실패 및 이전 문서 오류 표시 수정. 작업 탭(문서마다 탭, 오가도 편집·커서 그대로, 재변환 없음, ＋ 로 다른 폴더의 문서도) · 터미널·AI 패널에 📎 파일 넣기(끌어 놓기·Ctrl+V, Codex 는 그림을 -i 로) · 파일 목록이 저절로 갱신되고 끌어서 옮기기(↶ 되돌리기) · 워드·한글 저장 실패는 팝업 대신 띠([다시 열기] [다시 시도] [사본으로 저장]) — 실문서 1,416개로 저장 코드 검증(예외 0) · AI 패널의 Gemini 가 여러 줄 질문·📎 에서 멈추던 문제 고침 · 터미널 탭 이름 바꾸기 · AI 패널 상태줄 접기 · ⚙ 메뉴가 작은 화면에서 스크롤 · 오류·로그 창 자동 열림 없음 · 영어판 한글 0건, 세 화면 모드 동일.",
   "installer_win": "",
-  "sha256_win": "194da008da12573ec4b74c89d5ec7e60de738f95b1b92493234893428bc4c188",
-  "sha256_mac": "873eb39b71be3e0720181188a4fbb8e228e3a76f34d9c53f9a781385841b2827",
-  "sha256_installer_win": "2e59c7a7085c34ab624a6154ad7fa109a2b83ae7769291f22c81578a29806287"
+  "sha256_win": "0cbb5de3f88df98db784ed10c5f5b1f911ee4dc3b27e091df3a669c9be551149",
+  "sha256_mac": "9c4be7abd8bd1199a529564585dbf0f47fa97e8dbdce3db5f40694401661ec91",
+  "sha256_installer_win": "21e6a3fcfbd7b2dd814a7102c3273356090ef2f88ab7de198a48d1238afebc1d",
+  "notes_en": "Build 6: wording only — the AI-folder tutorial step and the manual now describe the selected-work-folder rule. Build 5: AI and new terminals use the selected work-folder root. Terminal selection follows work tabs; AI questions, drafts, settings, conversations and replies stay with each tab. Fixes reloading with the AI panel selected. Build 4: fixes TeX opening, saving and preview synchronization across work tabs, locked-PDF compilation failures and stale document errors. Work tabs (one per document; edits and cursor survive switching, no reconversion; ＋ opens documents from other folders) · 📎 attach files in the terminal and the AI panel (drag-and-drop, Ctrl+V; Codex gets pictures through -i) · the file list refreshes itself and files can be dragged to move (↶ undo) · a failed Word/Hangul save shows a band instead of a pop-up ([Reopen] [Retry] [Save a copy]) — the save code was checked on 1,416 real documents (zero exceptions) · Gemini in the AI panel no longer fails on multi-line prompts and 📎 · rename terminal tabs · fold the AI panel's status row · the ⚙ menu scrolls on small screens · the error/log pane no longer opens by itself · no Korean left in the English UI, three screen modes alike."
 }
