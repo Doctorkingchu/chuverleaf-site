@@ -4,7 +4,13 @@
   ※ 결제: 카드=Polar 체크아웃(CHUVERLEAF_CONFIG.polar, 상품별) · 계좌이체=구글폼(formUrl, 국내 전용·영어모드 숨김).
   ※ 얼리버드 마감 기준 = 날짜가 아니라 '인원수'. 선착순 100명(VIP 베타테스터)까지만 1회 결제·평생 이용.
      한도는 #seats data-limit, 현재 주문 수는 CHUVERLEAF_CONFIG.countUrl(구글시트 자동 집계)에서 읽는다.
-     101번째부터 구독제 전환 예정 — 마감되면 카운터가 자동으로 대기 안내로 바뀐다.
+     100명이 차거나 구독제(chuverleaf 2)가 시작되면 마감 — 차면 카운터가 자동으로 대기 안내로 바뀐다.
+  ※ 2026-10-18: "구독제냐"는 문의가 잦아 '구독 아님 · 한 번 결제 · 월 요금 없음'을 히어로(.nosub-line)·가격 소제목·
+     카드 배지(.nosub)·FAQ 첫 항목·메타 설명에 세웠다. '101번째부터 구독제' 언급은 VIP 띠(vip.p)와 FAQ(a3·a5)에만 남기고
+     히어로·가격 소제목·카드 항목에서는 뺐다 — 그 문장이 가격보다 먼저 읽혀 질문을 낳았다. 스타일은 style.css '구독 아님 배지'.
+  ※ 2026-10-22: 구독제 결정 — 1.x(평생판) 판매는 chuverleaf 2 구독 시작(2027년 초 예정, 판매 상황 보고 2~3월)과 함께 마감하고
+     (100명이 먼저 차면 그때), VIP 는 1.x 를 수정판까지 평생 무료로 쓴다. chuverleaf 2 는 별도 제품(VIP 에게 자동으로 가지 않고
+     구독도 생기지 않는다). 문구는 위 규칙대로 vip.p · faq a3 · a5 에만.
   ※ 가격(KO): 정가 ₩29,900 → 🏦 계좌이체 ₩14,900 (50% OFF) · 💳 카드 ₩22,900. 큰 숫자는 전부 계좌이체가다.
   ※ 코칭 ₩22,900 · 번들 ₩29,900 은 계좌이체 전용(Polar 가 코칭을 못 판다). EN 페이지는 USD 카드가만 쓴다.
   ※ 2026-09-11: 카드(Polar) 단가만 인상($9.99→$14.99 · ₩22,900). 계좌이체는 ₩14,900 그대로 두고,
@@ -18,7 +24,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>chuverleaf — 문서 작업이 이렇게 빨라도 돼? 로컬 LaTeX·Word·한글·PPT·Excel 실시간 미리보기 + AI</title>
-<meta name="description" content="한글(HWP)·Word·PPT·Excel·LaTeX 실시간 미리보기 + AI 패널, 전부 내 PC에서. 엑셀은 값만 고쳐도 서식·수식 보존. 선착순 100명 VIP 베타테스터 한정 ₩14,900 (정가 ₩29,900, 계좌이체가).">
+<meta name="description" content="한글(HWP)·Word·PPT·Excel·LaTeX 실시간 미리보기 + AI 패널, 전부 내 PC에서. 엑셀은 값만 고쳐도 서식·수식 보존. 구독 아님 — 한 번 결제 ₩14,900 (정가 ₩29,900, 계좌이체가), 선착순 100명 VIP 베타테스터 한정.">
 <link rel="icon" type="image/png" href="favicon.png">
 
 <link rel="canonical" href="https://chuverleaf.com/">
@@ -26,7 +32,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="chuverleaf">
 <meta property="og:title" content="문서 작업이 이렇게 빨라도 돼? — chuverleaf, 로컬 LaTeX·Word·한글·PPT·Excel + AI">
-<meta property="og:description" content="내 PC에서 한글·Word·PPT·엑셀·LaTeX 실시간 미리보기 + 1:1 AI 코칭까지. 선착순 100명 한정 ₩14,900 (정가 ₩29,900).">
+<meta property="og:description" content="내 PC에서 한글·Word·PPT·엑셀·LaTeX 실시간 미리보기 + 1:1 AI 코칭까지. 구독 아님 · 한 번 결제 ₩14,900 (정가 ₩29,900) · 선착순 100명 한정.">
 <meta property="og:url" content="https://chuverleaf.com/">
 <meta property="og:image" content="https://chuverleaf.com/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -34,7 +40,7 @@
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="문서 작업이 이렇게 빨라도 돼? — chuverleaf">
-<meta name="twitter:description" content="로컬 LaTeX·Word·한글·PPT·Excel 실시간 미리보기 + 1:1 AI 코칭. 선착순 100명 한정 ₩14,900.">
+<meta name="twitter:description" content="로컬 LaTeX·Word·한글·PPT·Excel 실시간 미리보기 + 1:1 AI 코칭. 구독 아님 · 한 번 결제 ₩14,900 · 선착순 100명 한정.">
 <meta name="twitter:image" content="https://chuverleaf.com/og-image.png">
 
 <link rel="stylesheet" href="style.css">
@@ -68,6 +74,7 @@
       <div class="sticker" data-i18n-html="hero.sticker">50% OFF<s>₩29,900</s></div>
       <a class="btn-ghost" id="apply-form" href="#features" data-i18n="hero.ctaWhy">기능 둘러보기</a>
     </div>
+    <p class="nosub-line" data-i18n-html="hero.nosub"><span class="nosub">✅ 구독 아님</span> <b>한 번 결제</b>면 끝 — 월 요금도 자동 결제도 없고, 업데이트는 무료입니다.</p>
     <p class="pay-hint">🏦 <b>계좌이체 기준 가격</b>입니다 — 카드로 결제하시면 ₩22,900 (수수료 포함).</p>
     
 
@@ -80,8 +87,8 @@
       <div class="seat-bar"><span class="seat-fill" id="seat-fill"></span></div>
       <span class="seat-meta" id="seat-meta"></span>
     </div>
-    <p class="cd-note" data-i18n-html="hero.cdNote">🎫 <b>선착순 100명</b>만 1회 결제로 <b>평생 이용</b> — 101번째부터는 <b>구독제</b>로 전환됩니다</p>
-    <div class="trust" data-i18n="hero.trust">✓ 로컬 전용 · ✓ 한글·Word·PPT·Excel·LaTeX · ✓ AI 패널 · ✓ 100명 한정 평생 이용</div>
+    <p class="cd-note" data-i18n-html="hero.cdNote">🎫 <b>선착순 100명</b> VIP 베타테스터만 <b>평생 이용</b> — 지금 결제하시는 분은 그 뒤에 무엇이 바뀌어도 그대로입니다</p>
+    <div class="trust" data-i18n="hero.trust">✓ 구독 아님 · 한 번 결제 · ✓ 로컬 전용 · ✓ 한글·Word·PPT·Excel·LaTeX · ✓ AI 패널 · ✓ 100명 한정 평생 이용</div>
   </div>
 
   <!-- 제품 미리보기 목업 -->
@@ -216,12 +223,12 @@
 
 <section id="pricing"><div class="wrap">
   <h2 class="sec" data-i18n="price.h">가격</h2>
-  <p class="sub" data-i18n-html="price.sub">🎫 <b>선착순 100명</b> VIP 베타테스터 한정 — 이후 <b>구독제로 전환</b>됩니다.</p>
+  <p class="sub" data-i18n-html="price.sub">✅ <b>구독이 아닙니다.</b> 한 번 결제하면 끝 — 월 요금도 자동 결제도 없습니다.<br>🎫 선착순 <b>100명</b> VIP 베타테스터 한정 평생 이용.</p>
   <div class="vip-band">
     <div class="vip-h" data-i18n-html="vip.h">지금 구매하시면 <b class="grad">VIP 베타테스터</b>입니다</div>
-    <p data-i18n-html="vip.p">선착순 <b>100명</b>까지만 <b>1회 결제로 평생 이용</b>입니다. 대신 쓰면서 불편했던 점을 알려주세요 —
+    <p data-i18n-html="vip.p">선착순 <b>100명</b>까지만 <b>한 번 결제로 평생 이용</b>입니다. 대신 쓰면서 불편했던 점을 알려주세요 —
        그 피드백이 다음 버전이 됩니다. 만드는 사람과 쓰는 사람이 아니라, <b>같이 만드는 사이</b>로 시작하는 겁니다.<br>
-       <b>101번째부터는 구독제</b>로 바뀌지만, 앞선 100명은 그 뒤로도 <b>평생 그대로</b>입니다.</p>
+       이 평생판은 100명이 차거나 2027년 초 구독제(chuverleaf 2)가 시작되면 마감됩니다. <b>지금 구매하시는 분은 구독이 아니고</b>, 지금의 chuverleaf 를 수정판까지 그 뒤로도 <b>평생 그대로</b> 쓰십니다.</p>
   </div>
   <div class="pr-urgent"><span class="pu-dot"></span><span data-i18n="price.tleft">남은 자리</span> <b id="cd2">--</b></div>
   <div class="prices">
@@ -233,6 +240,7 @@
         <span class="amt" data-i18n-html="price.c1.amt">₩14,900</span>
         <span class="was" data-i18n="price.c1.was">₩29,900</span>
         <span class="off">50% OFF</span>
+        <span class="nosub" data-i18n="price.nosub">✅ 구독 아님 · 한 번 결제</span>
       </div>
       <div class="paycompare">
         <div class="pc-row pc-best">
@@ -249,8 +257,8 @@
       
       <p class="tagline" data-i18n="price.c1.tag">미리보기 도구만 필요하면.</p>
       <ul>
-        <li data-i18n="price.c1.l1">전 기능 평생 사용 (1회 결제)</li>
-        <li data-i18n="price.c1.l2">100명 이후 구독제 — VIP 100명은 평생 소장</li>
+        <li data-i18n="price.c1.l1">전 기능 평생 사용 — 한 번 결제, 월 요금·자동 결제 없음</li>
+        <li data-i18n="price.c1.l2">VIP 100명은 뒤에 가격·방식이 바뀌어도 평생 그대로</li>
         <li data-i18n="price.c1.l3">무료 업데이트 (범위는 안내에 명시)</li>
       </ul>
       <div class="paybtns bank-first">
@@ -291,11 +299,12 @@
         <span class="was" data-i18n="price.c3.was">₩49,900</span>
         <span class="off" data-i18n="price.c3.off">한정가</span>
         <span class="bank-only">🏦 계좌이체 전용</span>
+        <span class="nosub" data-i18n="price.nosub">✅ 구독 아님 · 한 번 결제</span>
       </div>
       
       <p class="tagline" data-i18n-html="price.c3.tag"><b class="grad">코칭이 사실상 ₩15,000</b> — 도구 + 제대로 쓰는 법 = 진짜 변화.</p>
       <ul>
-        <li data-i18n="price.c3.l1">프로그램 전 기능 + 평생 사용</li>
+        <li data-i18n="price.c3.l1">프로그램 전 기능 + 평생 사용 (한 번 결제)</li>
         <li data-i18n-html="price.c3.l2">🎥 <b>1:1 코칭 60분</b> — 온라인·오프라인 중 편한 쪽</li>
         <li data-i18n-html="price.c3.l3">📄 <b>내 문서로 바로</b> — 논문·제안서·보고서 뭐든</li>
         <li data-i18n-html="price.c3.l4">⚡ 핵심만 쏙쏙 · 끝난 뒤에도 질문 가능</li>
@@ -315,7 +324,8 @@
     <a class="btn-buy" id="buy-all" href="#" style="font-size:18px;padding:17px 46px" data-i18n="price.buyAll">🏦 계좌이체로 주문 — ₩14,900 (최저가)</a>
     <p class="pay-hint">카드로 즉시 결제하고 싶으시면 위 <b>프로그램</b> 카드의 «💳 카드로 구매» 를 눌러 주세요 (₩22,900).</p>
   </div>
-  <p class="note" data-i18n-html="price.note">🏦 <b>계좌이체가 ₩8,000 저렴합니다</b> — 카드 결제에 붙는 해외 결제사 수수료가 없기 때문입니다.<br>
+  <p class="note" data-i18n-html="price.note">✅ <b>모든 상품은 한 번만 결제합니다</b> — 구독·월 요금·자동 결제·갱신이 없습니다.<br>
+     🏦 <b>계좌이체가 ₩8,000 저렴합니다</b> — 카드 결제에 붙는 해외 결제사 수수료가 없기 때문입니다.<br>
      💳 카드 결제는 즉시 완료(달러·원화 표시) · 🏦 계좌이체는 주문서 제출 후 입금 확인 ·
      어떤 방식이든 <b>24시간 내 메일로 다운로드 링크</b>를 보내드립니다 · 7일 청약철회 가능.<br>
      <b>1:1 코칭이 포함된 상품(코칭 · 번들)은 계좌이체로 주문해 주세요.</b>
@@ -363,6 +373,12 @@
 <section id="faq"><div class="wrap">
   <h2 class="sec" data-i18n="faq.h">자주 묻는 질문</h2>
   <div class="faq">
+    <details open><summary data-i18n="faq.q3">구독인가요? 매달 돈이 나가나요?</summary>
+      <p data-i18n-html="faq.a3"><b>아니요, 구독이 아닙니다.</b> 한 번 결제하면 끝이고, 월 요금·자동 결제·갱신이 없습니다.
+         선착순 100명(VIP 베타테스터)은 지금 판매하는 chuverleaf(1.x)를 <b>평생 사용</b>하며, 수정판 업데이트도 계속 무료입니다.
+         2027년 초 구독제 <b>chuverleaf 2</b> 가 시작되면(100명이 먼저 차면 그때) 이 평생판 판매는 마감되지만, 앞서 구매하신 분은 영향이 없습니다.
+         chuverleaf 2 는 별도 상품이라, 쓰고 계신 chuverleaf 가 2 로 바뀌거나 구독이 생기는 일은 없습니다.
+         AI(Claude·ChatGPT·Gemini) 이용 요금은 chuverleaf 가격과 별개로 각자의 계정 조건을 따릅니다 — 저희가 AI 요금을 받지는 않습니다.</p></details>
     <details><summary data-i18n="faq.q1">1:1 AI 코칭은 어떻게 진행되나요?</summary>
       <p data-i18n-html="faq.a1"><b>60분, 1:1</b>입니다. <b>화상(온라인)</b>이나 <b>직접 만나서(오프라인·서울)</b> 중 편한 쪽을 고르시면 됩니다.
          정해진 커리큘럼을 읽어드리는 게 아니라, <b>지금 쓰고 계신 문서</b>(논문·제안서·보고서 무엇이든)를 함께 열어
@@ -371,12 +387,10 @@
     <details><summary data-i18n="faq.q5">VIP 베타테스터가 뭔가요?</summary>
       <p data-i18n-html="faq.a5">chuverleaf를 <b>가장 먼저 쓰는 100명</b>입니다. 이분들만 <b>1회 결제로 평생 이용</b>이고,
          대신 쓰면서 불편했던 점·필요한 기능을 알려주시면 그게 다음 버전에 반영됩니다.
-         <b>101번째부터는 구독제</b>로 전환되지만, 앞선 100명은 그 뒤로도 <b>평생 그대로</b> 쓰십니다.
+         100명이 차거나 2027년 초 구독제(chuverleaf 2)가 시작되면 이 평생판 판매는 마감되지만, <b>지금 구매하시는 분은 구독이 아니고</b> 지금의 chuverleaf 를 수정판까지 그 뒤로도 <b>평생 그대로</b> 쓰십니다.
          남은 자리는 페이지 위쪽에서 실시간으로 확인하실 수 있습니다.</p></details>
     <details><summary data-i18n="faq.q2">설치하려면 뭐가 필요한가요?</summary>
       <p data-i18n="faq.a2">받은 파일을 실행하면 끝입니다 — zip 이면 압축을 풀고 chuverleaf-1.6.7.exe 를, 설치 파일(chuverleaf-setup.exe)이면 그것을 더블클릭합니다. 관리자 권한이 필요 없고, 처음 켤 때 AI 도구(Node.js · Claude Code · Codex · Gemini CLI)를 알아서 받습니다(1.6.6). 아직 서명하지 않은 프로그램이라 'Windows의 PC를 보호했습니다' 창이 뜨면 [추가 정보] → [실행]을 누르세요. LaTeX 미리보기엔 TeX 배포판(TeX Live·MiKTeX), Word·한글·PPT 변환엔 해당 프로그램(MS Office·한컴오피스 등)이 필요합니다. AI 기능은 각 서비스의 계정(로그인)이 필요합니다.</p></details>
-    <details><summary data-i18n="faq.q3">구독인가요?</summary>
-      <p data-i18n="faq.a3">선착순 100명(VIP 베타테스터)까지는 1회 결제 후 평생 사용입니다. 100명이 차면 이후 구매자부터 구독제로 전환될 예정이지만, 앞선 100명은 영향 없이 평생 사용하며 업데이트도 계속 무료로 받습니다.</p></details>
     <details><summary data-i18n="faq.q4">결제·환불은요?</summary>
       <p data-i18n-html="faq.a4">한국은 원화 정찰 가격(계좌이체 ₩14,900~ · 카드 ₩22,900~)으로 결제됩니다 (해외는 USD). 환불은
          <a href="refund.html">환불정책</a>을 참고하세요.</p></details>
@@ -408,7 +422,7 @@
 
 <!-- 모바일 하단 고정 결제 바 (스크롤 시 표시 · 가격/푸터 화면에선 숨김) -->
 <div class="m-bar" id="m-bar">
-  <div class="m-bar-info"><span data-i18n-html="mbar.price"><b>₩29,900</b> <s>₩49,900</s></span><br><span data-i18n="mbar.t">번들 · 선착순 100명 한정</span></div>
+  <div class="m-bar-info"><span data-i18n-html="mbar.price"><b>₩29,900</b> <s>₩49,900</s></span><br><span data-i18n="mbar.t">번들 · 한 번 결제 · 100명 한정</span></div>
   <a class="m-bar-btn" id="m-buy" href="#pricing" data-i18n="mbar.buy">바로 결제 →</a>
 </div>
 
@@ -424,7 +438,7 @@
     "mbar.price": '<b>$29.99</b> <s>$52.98</s>',
     "pay.card": "💳 Pay by card", "pay.bank": "🏦 Bank transfer (KRW, Korea only)",
     "pay.cardBuy": "💳 Pay by card — $14.99", "pay.bankBuy": "🏦 Bank transfer (KRW, Korea only)",
-    "price.tleft": "⚡ Seats left", "mbar.t": "bundle · 100 seats only", "mbar.buy": "Buy now →",
+    "price.tleft": "⚡ Seats left", "mbar.t": "bundle · pay once · 100 seats only", "mbar.buy": "Buy now →",
     "mq.1": "📄 Live LaTeX compile", "mq.2": "📝 HWP·Word·PPT preview",
     "mq.3": "📊 Excel formats & formulas 100% kept", "mq.4": "🤖 Claude·Codex AI panel",
     "mq.5": "🔒 No cloud upload", "mq.6": "📚 IEEE·NeurIPS templates built-in",
@@ -451,10 +465,12 @@
     "seat.title":"🎫 VIP beta testers — 100 seats only", "seat.unit":" seats left",
     "seat.meta":"{t} of {L} taken", "seat.full":"All 100 seats are taken.",
     "vip.h":"Buy now and you're a <b class=\"grad\">VIP beta tester</b>",
-    "vip.p":"Only the first <b>100</b> get <b>one payment, lifetime use</b>. In return, tell us what felt awkward — your feedback becomes the next version. Not maker and customer, but <b>people building it together</b>.<br>From <b>#101 it becomes a subscription</b>, but the first 100 keep theirs <b>for life</b>.",
-    "hero.cdNote":"🎫 Only the <b>first 100</b> get <b>lifetime use</b> for one payment — from #101 it becomes a <b>subscription</b>",
+    "vip.p":"Only the first <b>100</b> get <b>one payment, lifetime use</b>. In return, tell us what felt awkward — your feedback becomes the next version. Not maker and customer, but <b>people building it together</b>.<br>This lifetime edition closes once the 100 seats are gone or when the subscription edition (chuverleaf 2, planned for early 2027) launches — whichever comes first. <b>What you buy now is not a subscription</b>: you keep the chuverleaf you have, fixes included, <b>for life</b>.",
+    "hero.cdNote":"🎫 Only the <b>first 100</b> VIP beta testers get <b>lifetime use</b> — whatever changes later, what you buy now stays yours",
+    "hero.nosub":"<span class=\"nosub\">✅ Not a subscription</span> <b>Pay once</b> and you're done — no monthly fee, no auto-renewal, free updates.",
+    "price.nosub":"✅ Not a subscription · pay once",
     "hero.ctaBuy":"Start now for $14.99 →", "hero.ctaWhy":"Explore features",
-    "hero.trust":"✓ Local-only · ✓ Hangul·Word·PPT·Excel·LaTeX · ✓ AI panel · ✓ 100 seats · lifetime use",
+    "hero.trust":"✓ Not a subscription · pay once · ✓ Local-only · ✓ Hangul·Word·PPT·Excel·LaTeX · ✓ AI panel · ✓ 100 seats · lifetime use",
     "feat.latex.h":"📄 Live LaTeX",
     "feat.latex.p":"Auto-compiles and previews the moment you save. Korean docs auto-pick xelatex; click an error to jump to its line.",
     "feat.office.h":"📝 Word · Hangul · PPT",
@@ -505,9 +521,9 @@
     "rev.countN":"{n} reviews", "rev.outOf":"out of 5", "rev.loadFail":"Couldn't load reviews. Please try again shortly.",
     "rev.verShort":"✓ verified user", "rev.ctaT":"What the reviews describe — see for yourself while seats remain", "rev.ctaB":"🍃 Become a VIP beta tester",
     "price.h":"Pricing",
-    "price.sub":"🎫 Only the <b>first 100</b> VIP beta testers — after that we <b>switch to subscription</b>.",
+    "price.sub":"✅ <b>Not a subscription.</b> Pay once and you're done — no monthly fee, no auto-renewal.<br>🎫 Only the <b>first 100</b> VIP beta testers · lifetime use.",
     "price.c1.badge":"Tool only", "price.c1.h":"chuverleaf program", "price.c1.tag":"If you just need the preview tool.",
-    "price.c1.l1":"All features, forever (one-time payment)", "price.c1.l2":"Subscription after 100 seats — the first 100 keep it for life",
+    "price.c1.l1":"All features, forever — one payment, no monthly fee, no auto-renewal", "price.c1.l2":"The first 100 keep it for life, whatever changes later",
     "price.c1.l3":"Free updates (scope stated in the guide)",
     "price.c2.badge":"Coaching only", "price.c2.h":"1:1 AI coaching", "price.c2.tag":"If you have the tool and just want to use it properly.",
     "price.c2.l1":"🎥 <b>Online (video)</b>, or ☕ <b>in person</b> if you're in Seoul",
@@ -516,18 +532,18 @@
     "price.c2.l4":"💬 Keep asking questions after the session",
     "price.c3.badge":"BEST · includes 1:1 coaching", "price.c3.h":"Program + 1:1 AI coaching", "price.c3.off":"Limited price",
     "price.c3.tag":"<b class=\"grad\">The coaching is effectively $15</b> — tool + knowing how to use it = real change.",
-    "price.c3.l1":"All program features + lifetime use",
+    "price.c3.l1":"All program features + lifetime use (one payment)",
     "price.c3.l2":"🎥 <b>60-min 1:1 coaching</b> — online or in person",
     "price.c3.l3":"📄 <b>Straight into your own document</b> — paper, proposal, report",
     "price.c3.l4":"⚡ Essentials only · keep asking afterwards",
     "price.c3.l5":"🎫 <b class=\"grad\">VIP beta tester · 100 seats only</b> · lifetime use locked in",
     "price.buyAll": "🍃 Buy chuverleaf now (card)",
-    "price.note": '💳 Card payments complete instantly · your download link is emailed <b>within 24 hours</b> · 7-day withdrawal (refund) available.<br><b>Plans that include 1:1 coaching (Coaching · Bundle) cannot be paid by card</b> — the session has to be scheduled with you. Bank transfer is Korea-only, so from outside Korea please use <b>✉ Email to order</b> on those cards.<br>💻 macOS build is <b>Apple Silicon (M1 or newer)</b> only — it will not run on Intel Macs.',
+    "price.note": '✅ <b>Every plan is a single payment</b> — no subscription, no monthly fee, no auto-renewal.<br>💳 Card payments complete instantly · your download link is emailed <b>within 24 hours</b> · 7-day withdrawal (refund) available.<br><b>Plans that include 1:1 coaching (Coaching · Bundle) cannot be paid by card</b> — the session has to be scheduled with you. Bank transfer is Korea-only, so from outside Korea please use <b>✉ Email to order</b> on those cards.<br>💻 macOS build is <b>Apple Silicon (M1 or newer)</b> only — it will not run on Intel Macs.',
     "faq.h":"Frequently asked questions",
     "faq.q1":"How does the 1:1 AI coaching work?",
     "faq.a1":"<b>60 minutes, one to one.</b> Pick whichever suits you — <b>video call</b> or <b>in person</b> (Seoul). Instead of reading out a fixed curriculum, we open <b>the document you're actually writing</b> (paper, proposal, report — anything) and cover <b>only what you need</b>: using Claude Code·Codex directly on your files, and getting the most out of chuverleaf. We arrange a time by email after purchase, and you can <b>keep asking questions afterwards</b>.",
     "faq.q5":"What is a VIP beta tester?",
-    "faq.a5":"The <b>first 100 people</b> to use chuverleaf. Only they get <b>lifetime use for a single payment</b>. In return, you tell us what felt awkward or what you need, and it goes into the next version. <b>From #101 it becomes a subscription</b>, but the first 100 keep theirs <b>for life</b>. You can see the remaining seats live at the top of this page.",
+    "faq.a5":"The <b>first 100 people</b> to use chuverleaf. Only they get <b>lifetime use for a single payment</b>. In return, you tell us what felt awkward or what you need, and it goes into the next version. Sales of this lifetime edition close once the 100 seats are gone or when the subscription edition (chuverleaf 2, early 2027) launches, but <b>what you buy now is not a subscription</b> and the first 100 keep their chuverleaf, fixes included, <b>for life</b>. You can see the remaining seats live at the top of this page.",
     "faq.q6":"Which AI models can I use?",
     "faq.a6":"Claude Code (Opus 5.5, Sonnet 5.5, Haiku 5.5, Fable 5.1 …), Codex (GPT-6 Sol, the GPT-5.6 family, GPT-5.5) and Gemini CLI models, chosen in the AI panel. The [✓?] next to the model checks on the spot whether your signed-in account can really use it — GPT-6.1 Sol, for example, needs an API key rather than a ChatGPT login. New models arrive through updates (1.6.7).",
     "faq.q7":"How do I install the AI tools (Claude Code, Codex, Gemini CLI)?",
@@ -538,8 +554,8 @@
     "faq.a9":"When a new version is out the app tells you, one button downloads it, and it is swapped in the next time you start (1.6.7). A download is applied only after its size and SHA-256 check out. ⚙ → Auto-update turns it off. VIP beta testers keep getting updates free.",
     "faq.q2":"What do I need to install?",
     "faq.a2":"Run what you received and you are done — a zip: unzip and double-click chuverleaf-1.6.7.exe; an installer (chuverleaf-setup.exe): double-click it. No admin rights are needed, and the first start fetches the AI tools (Node.js, Claude Code, Codex, Gemini CLI) by itself (1.6.6). The program is not code-signed yet, so if Windows shows 'Windows protected your PC', click More info → Run anyway. LaTeX preview needs a TeX distribution (TeX Live / MiKTeX); Word·Hangul·PPT conversion needs the matching app (MS Office, Hancom Office…). The AI features need an account (login) with each service.",
-    "faq.q3":"Is it a subscription?",
-    "faq.a3":"For the first 100 (VIP beta testers) it's pay once, use forever. Once 100 seats are gone, buyers after that move to a subscription — but the first 100 are unaffected: lifetime use, with updates still free.",
+    "faq.q3":"Is it a subscription? Will I be charged monthly?",
+    "faq.a3":"<b>No — it is not a subscription.</b> You pay once and that's it: no monthly fee, no auto-renewal. The first 100 (VIP beta testers) get <b>lifetime use</b> of the chuverleaf sold today (1.x), with fix updates still free. When the subscription edition, <b>chuverleaf 2</b>, launches in early 2027 (or once the 100 seats are gone, whichever comes first) this lifetime edition stops being sold, but earlier buyers are unaffected: chuverleaf 2 is a separate product, so your copy never turns into one and no subscription appears. The AI services themselves (Claude, ChatGPT, Gemini) are billed by your own accounts, separately from chuverleaf — we never charge for AI usage.",
     "faq.q4":"Payment & refunds?",
     "faq.a4":"Prices are in USD for international customers (Korean customers see fixed KRW pricing). For refunds, see our <a href=\"refund.html\">refund policy</a>.",
     "footer.refund":"Refund policy", "footer.privacy":"Privacy policy", "footer.terms":"Terms (EULA)", "footer.contact":"Contact"
