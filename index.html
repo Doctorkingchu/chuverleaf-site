@@ -11,11 +11,8 @@
   ※ 2026-10-22: 구독제 결정 — 1.x(평생판) 판매는 chuverleaf 2 구독 시작(2027년 초 예정, 판매 상황 보고 2~3월)과 함께 마감하고
      (100명이 먼저 차면 그때), VIP 는 1.x 를 수정판까지 평생 무료로 쓴다. chuverleaf 2 는 별도 제품(VIP 에게 자동으로 가지 않고
      구독도 생기지 않는다). 문구는 위 규칙대로 vip.p · faq a3 · a5 에만.
-  ※ 가격(KO): 정가 ₩29,900 → 🏦 계좌이체 ₩14,900 (50% OFF) · 💳 카드 ₩22,900. 큰 숫자는 전부 계좌이체가다.
-  ※ 코칭 ₩22,900 · 번들 ₩29,900 은 계좌이체 전용(Polar 가 코칭을 못 판다). EN 페이지는 USD 카드가만 쓴다.
-  ※ 2026-09-11: 카드(Polar) 단가만 인상($9.99→$14.99 · ₩22,900). 계좌이체는 ₩14,900 그대로 두고,
-  ※   수수료가 없어 8,000원 싸다는 것을 프로그램 카드의 비교표(.paycompare)로 어필한다.
-  ※   가격 정본 = chuverleaf-doc/3_판매·운영/가격_정본.md — 여기를 고치면 그 파일도 같이 고칠 것.
+  ※ 가격(2026-12-23 고정가): 프로그램 ₩29,900 · 1:1 AI 코칭 ₩22,900 · 번들 ₩49,900 — 계좌이체·카드 같은 값, EN 페이지도 원화.
+  ※   코칭·번들은 계좌이체 전용. 가격 규칙과 바꾸는 순서는 가격_정본.md — 여기를 고치면 그 파일도 같이 고칠 것.
   ※ '강의 5강' → '1:1 AI 코칭'(온·오프라인)으로 상품 개편 (2026-09-04, DDM 스파크랩 자문 반영).
   ※ 정적 파일 — 폴더째 Netlify/GitHub Pages/Vercel 에 배포.
 -->
@@ -24,7 +21,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>chuverleaf — 문서 작업이 이렇게 빨라도 돼? 로컬 LaTeX·Word·한글·PPT·Excel 실시간 미리보기 + AI</title>
-<meta name="description" content="한글(HWP)·Word·PPT·Excel·LaTeX 실시간 미리보기 + AI 패널, 전부 내 PC에서. 엑셀은 값만 고쳐도 서식·수식 보존. 구독 아님 — 한 번 결제 ₩14,900 (정가 ₩29,900, 계좌이체가), 선착순 100명 VIP 베타테스터 한정.">
+<meta name="description" content="한글(HWP)·Word·PPT·Excel·LaTeX 실시간 미리보기 + AI 패널, 전부 내 PC에서. 엑셀은 값만 고쳐도 서식·수식 보존. 구독 아님 — 한 번 결제 ₩29,900 (계좌이체·카드 같은 가격), 선착순 100명 VIP 베타테스터 한정.">
 <link rel="icon" type="image/png" href="favicon.png">
 
 <link rel="canonical" href="https://chuverleaf.com/">
@@ -32,7 +29,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="chuverleaf">
 <meta property="og:title" content="문서 작업이 이렇게 빨라도 돼? — chuverleaf, 로컬 LaTeX·Word·한글·PPT·Excel + AI">
-<meta property="og:description" content="내 PC에서 한글·Word·PPT·엑셀·LaTeX 실시간 미리보기 + 1:1 AI 코칭까지. 구독 아님 · 한 번 결제 ₩14,900 (정가 ₩29,900) · 선착순 100명 한정.">
+<meta property="og:description" content="내 PC에서 한글·Word·PPT·엑셀·LaTeX 실시간 미리보기 + 1:1 AI 코칭까지. 구독 아님 · 한 번 결제 ₩29,900 · 선착순 100명 한정.">
 <meta property="og:url" content="https://chuverleaf.com/">
 <meta property="og:image" content="https://chuverleaf.com/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -40,7 +37,7 @@
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="문서 작업이 이렇게 빨라도 돼? — chuverleaf">
-<meta name="twitter:description" content="로컬 LaTeX·Word·한글·PPT·Excel 실시간 미리보기 + 1:1 AI 코칭. 구독 아님 · 한 번 결제 ₩14,900 · 선착순 100명 한정.">
+<meta name="twitter:description" content="로컬 LaTeX·Word·한글·PPT·Excel 실시간 미리보기 + 1:1 AI 코칭. 구독 아님 · 한 번 결제 ₩29,900 · 선착순 100명 한정.">
 <meta name="twitter:image" content="https://chuverleaf.com/og-image.png">
 
 <link rel="stylesheet" href="style.css">
@@ -55,7 +52,7 @@
     <a href="#bundle" data-i18n="nav.bundle">1:1 코칭</a>
     <a href="#reviews" data-i18n="nav.reviews">후기</a>
     <a href="#faq" data-i18n="faq">FAQ</a>
-    <a class="nav-cta" href="#pricing" data-i18n="nav.buy">₩14,900 · 100명 한정 🍃</a>
+    <a class="nav-cta" href="#pricing" data-i18n="nav.buy">₩29,900 · 100명 한정 🍃</a>
     <select id="lang-select-hp" aria-label="Language" class="lang-sel">
       <option value="ko">🌐 한국어</option>
       <option value="en">🌐 English</option>
@@ -70,12 +67,12 @@
     <p class="lede" data-i18n="hero.lede">한글·Word·LaTeX·엑셀 + AI를 한 화면에. 내 PC에서 바로 고치고, 저장하면 바로 보인다.</p>
 
     <div class="cta">
-      <a class="btn-buy" href="#pricing" data-i18n="hero.ctaBuy">지금 ₩14,900에 시작 →</a>
-      <div class="sticker" data-i18n-html="hero.sticker">50% OFF<s>₩29,900</s></div>
+      <a class="btn-buy" href="#pricing" data-i18n="hero.ctaBuy">지금 ₩29,900에 시작 →</a>
+      <div class="sticker" data-i18n-html="hero.sticker">선착순<b style="display:block;font-weight:600;opacity:.85;font-size:12px">100명 한정</b></div>
       <a class="btn-ghost" id="apply-form" href="#features" data-i18n="hero.ctaWhy">기능 둘러보기</a>
     </div>
     <p class="nosub-line" data-i18n-html="hero.nosub"><span class="nosub">✅ 구독 아님</span> <b>한 번 결제</b>면 끝 — 월 요금도 자동 결제도 없고, 업데이트는 무료입니다.</p>
-    <p class="pay-hint">🏦 <b>계좌이체 기준 가격</b>입니다 — 카드로 결제하시면 ₩22,900 (수수료 포함).</p>
+    <p class="pay-hint">🏦 계좌이체 · 💳 카드 결제 <b>모두 같은 가격</b>입니다.</p>
     
 
     <!-- VIP 베타테스터 100명 한정 — 남은 자리 (날짜 마감 아님) -->
@@ -237,22 +234,9 @@
       <span class="badge plain" data-i18n="price.c1.badge">도구만</span>
       <h3 data-i18n="price.c1.h">chuverleaf 프로그램</h3>
       <div class="amtrow">
-        <span class="amt" data-i18n-html="price.c1.amt">₩14,900</span>
-        <span class="was" data-i18n="price.c1.was">₩29,900</span>
-        <span class="off">50% OFF</span>
+        <span class="amt" data-i18n-html="price.c1.amt">₩29,900</span>
+        <span class="off" data-i18n="price.c1.off">선착순 100명</span>
         <span class="nosub" data-i18n="price.nosub">✅ 구독 아님 · 한 번 결제</span>
-      </div>
-      <div class="paycompare">
-        <div class="pc-row pc-best">
-          <span class="pc-way">🏦 계좌이체</span>
-          <span class="pc-amt">₩14,900</span>
-          <span class="pc-tag">-8,000원</span>
-        </div>
-        <div class="pc-row">
-          <span class="pc-way">💳 카드 결제</span>
-          <span class="pc-amt">₩22,900</span>
-        </div>
-        <p class="pc-why">카드는 해외 결제사 수수료가 붙습니다. <b>계좌이체는 그 수수료가 없어 그만큼 돌려드립니다.</b></p>
       </div>
       
       <p class="tagline" data-i18n="price.c1.tag">미리보기 도구만 필요하면.</p>
@@ -262,8 +246,8 @@
         <li data-i18n="price.c1.l3">무료 업데이트 (범위는 안내에 명시)</li>
       </ul>
       <div class="paybtns bank-first">
-        <a class="pay-bank" id="pay-bank-program" href="#" data-i18n="pay.bankBuy">🏦 계좌이체로 주문 — ₩14,900</a>
-        <a class="btn-buy pay-card" id="pay-card-program" href="#" data-i18n="pay.cardBuy">💳 카드로 구매 — ₩22,900</a>
+        <a class="pay-bank" id="pay-bank-program" href="#" data-i18n="pay.bankBuy">🏦 계좌이체로 주문 — ₩29,900</a>
+        <a class="btn-buy pay-card" id="pay-card-program" href="#" data-i18n="pay.cardBuy">💳 카드로 구매 — ₩29,900</a>
       </div>
 
     </div>
@@ -286,7 +270,7 @@
       <div class="paybtns">
         <a class="btn-buy pay-card" id="pay-card-course" href="#" data-i18n="pay.card">💳 카드로 구매</a>
         <a class="pay-bank" id="pay-bank-course" href="#" data-i18n="pay.bank">🏦 계좌이체로 주문 (원화)</a>
-        <a class="pay-mail" href="mailto:yeonouk1@snu.ac.kr?subject=chuverleaf%201%3A1%20AI%20coaching%20order">✉ Email to order</a>
+        <a class="pay-mail" href="mailto:chuverleaf@gmail.com?subject=chuverleaf%201%3A1%20AI%20coaching%20order">✉ Email to order</a>
       </div>
 
     </div>
@@ -295,14 +279,13 @@
       <span class="badge" data-i18n="price.c3.badge">BEST · 1:1 코칭 포함</span>
       <h3 data-i18n="price.c3.h">프로그램 + 1:1 AI 코칭</h3>
       <div class="amtrow">
-        <span class="amt" data-i18n-html="price.c3.amt">₩29,900</span>
-        <span class="was" data-i18n="price.c3.was">₩49,900</span>
-        <span class="off" data-i18n="price.c3.off">한정가</span>
+        <span class="amt" data-i18n-html="price.c3.amt">₩49,900</span>
+        <span class="was-sum" style="color:var(--soft);font-size:14px" data-i18n="price.c3.was">따로 사면 ₩52,800</span>
         <span class="bank-only">🏦 계좌이체 전용</span>
         <span class="nosub" data-i18n="price.nosub">✅ 구독 아님 · 한 번 결제</span>
       </div>
       
-      <p class="tagline" data-i18n-html="price.c3.tag"><b class="grad">코칭이 사실상 ₩15,000</b> — 도구 + 제대로 쓰는 법 = 진짜 변화.</p>
+      <p class="tagline" data-i18n-html="price.c3.tag"><b class="grad">코칭이 사실상 ₩20,000</b> — 도구 + 제대로 쓰는 법 = 진짜 변화.</p>
       <ul>
         <li data-i18n="price.c3.l1">프로그램 전 기능 + 평생 사용 (한 번 결제)</li>
         <li data-i18n-html="price.c3.l2">🎥 <b>1:1 코칭 60분</b> — 온라인·오프라인 중 편한 쪽</li>
@@ -313,7 +296,7 @@
       <div class="paybtns">
         <a class="btn-buy pay-card" id="pay-card-bundle" href="#" data-i18n="pay.card">💳 카드로 구매</a>
         <a class="pay-bank" id="pay-bank-bundle" href="#" data-i18n="pay.bank">🏦 계좌이체로 주문 (원화)</a>
-        <a class="pay-mail" href="mailto:yeonouk1@snu.ac.kr?subject=chuverleaf%20bundle%20order">✉ Email to order</a>
+        <a class="pay-mail" href="mailto:chuverleaf@gmail.com?subject=chuverleaf%20bundle%20order">✉ Email to order</a>
       </div>
 
     </div>
@@ -321,12 +304,12 @@
   </div>
 
   <div style="text-align:center;margin-top:34px">
-    <a class="btn-buy" id="buy-all" href="#" style="font-size:18px;padding:17px 46px" data-i18n="price.buyAll">🏦 계좌이체로 주문 — ₩14,900 (최저가)</a>
-    <p class="pay-hint">카드로 즉시 결제하고 싶으시면 위 <b>프로그램</b> 카드의 «💳 카드로 구매» 를 눌러 주세요 (₩22,900).</p>
+    <a class="btn-buy" id="buy-all" href="#" style="font-size:18px;padding:17px 46px" data-i18n="price.buyAll">🏦 계좌이체로 주문 — ₩29,900</a>
+    <p class="pay-hint">카드로 즉시 결제하고 싶으시면 위 <b>프로그램</b> 카드의 «💳 카드로 구매» 를 눌러 주세요 (같은 가격 ₩29,900).</p>
   </div>
   <p class="note" data-i18n-html="price.note">✅ <b>모든 상품은 한 번만 결제합니다</b> — 구독·월 요금·자동 결제·갱신이 없습니다.<br>
-     🏦 <b>계좌이체가 ₩8,000 저렴합니다</b> — 카드 결제에 붙는 해외 결제사 수수료가 없기 때문입니다.<br>
-     💳 카드 결제는 즉시 완료(달러·원화 표시) · 🏦 계좌이체는 주문서 제출 후 입금 확인 ·
+     🏦 계좌이체 · 💳 카드 결제 <b>모두 같은 가격</b>입니다.<br>
+     💳 카드 결제는 즉시 완료(원화 결제) · 🏦 계좌이체는 주문서 제출 후 입금 확인 ·
      어떤 방식이든 <b>24시간 내 메일로 다운로드 링크</b>를 보내드립니다 · 7일 청약철회 가능.<br>
      <b>1:1 코칭이 포함된 상품(코칭 · 번들)은 계좌이체로 주문해 주세요.</b>
      일정을 함께 잡아야 하는 서비스라 카드결제를 받지 않습니다.<br>
@@ -392,7 +375,7 @@
     <details><summary data-i18n="faq.q2">설치하려면 뭐가 필요한가요?</summary>
       <p data-i18n="faq.a2">받은 파일을 실행하면 끝입니다 — zip 이면 압축을 풀고 chuverleaf-1.6.7.exe 를, 설치 파일(chuverleaf-setup.exe)이면 그것을 더블클릭합니다. 관리자 권한이 필요 없고, 처음 켤 때 AI 도구(Node.js · Claude Code · Codex · Gemini CLI)를 알아서 받습니다(1.6.6). 아직 서명하지 않은 프로그램이라 'Windows의 PC를 보호했습니다' 창이 뜨면 [추가 정보] → [실행]을 누르세요. LaTeX 미리보기엔 TeX 배포판(TeX Live·MiKTeX), Word·한글·PPT 변환엔 해당 프로그램(MS Office·한컴오피스 등)이 필요합니다. AI 기능은 각 서비스의 계정(로그인)이 필요합니다.</p></details>
     <details><summary data-i18n="faq.q4">결제·환불은요?</summary>
-      <p data-i18n-html="faq.a4">한국은 원화 정찰 가격(계좌이체 ₩14,900~ · 카드 ₩22,900~)으로 결제됩니다 (해외는 USD). 환불은
+      <p data-i18n-html="faq.a4">모든 상품은 원화 정찰 가격입니다(프로그램 ₩29,900 — 계좌이체·카드 같은 가격). 환불은
          <a href="refund.html">환불정책</a>을 참고하세요.</p></details>
     <details><summary data-i18n="faq.q6">어떤 AI 모델을 쓸 수 있나요?</summary>
       <p data-i18n="faq.a6">Claude Code(Opus 5.5 · Sonnet 5.5 · Haiku 5.5 · Fable 5.1 등), Codex(GPT-6 Sol · GPT-5.6 계열 · GPT-5.5), Gemini CLI 의 모델을 AI 패널에서 고릅니다. 모델 옆 [✓?] 를 누르면 지금 로그인한 계정으로 실제로 되는지 바로 확인해 줍니다 — 예를 들어 GPT-6.1 Sol 은 ChatGPT 로그인이 아니라 API 키가 필요하다고 알려 줍니다. 새 모델이 나오면 업데이트로 추가됩니다(1.6.7).</p></details>
@@ -412,17 +395,16 @@
     <a href="refund.html" data-i18n="footer.refund">환불정책</a>
     <a href="privacy.html" data-i18n="footer.privacy">개인정보처리방침</a>
     <a href="terms.html" data-i18n="footer.terms">이용약관(EULA)</a>
-    <a href="mailto:yeonouk1@snu.ac.kr" data-i18n="footer.contact">문의</a>
+    <a href="mailto:chuverleaf@gmail.com" data-i18n="footer.contact">문의</a>
   </div>
-  <!-- 전자상거래법: 출시 전 아래 판매자 정보를 반드시 채울 것 -->
-  <div class="seller">상호 ____________ · 대표 추연욱 · 사업자등록번호 ___-__-_____ ·
-    통신판매업신고 제____호 · 주소 ____________ · 연락처 ____________ · 이메일 yeonouk1@snu.ac.kr</div>
+  <!-- 판매자 정보 — index·privacy·refund·terms 네 곳에 같은 줄. 바꿀 땐 네 곳 같이. -->
+  <div class="seller">상호 추버리프(chuverleaf) · 대표 추연욱 · 대학원생 창업동아리(예비창업자) — 사업자등록 전, 2027년 3월 등록 예정 · 통신판매업 신고 면제(직전 연도 거래 50회 미만) · 주소 서울시 관악구 관악로 1 서울대학교 130동 301호 · 전화 010-3087-1277 · 이메일 chuverleaf@gmail.com · 호스팅 Netlify</div>
   <div class="copyr">© 2026 Yeonouk Chu. chuverleaf. All rights reserved.</div>
 </div></footer>
 
 <!-- 모바일 하단 고정 결제 바 (스크롤 시 표시 · 가격/푸터 화면에선 숨김) -->
 <div class="m-bar" id="m-bar">
-  <div class="m-bar-info"><span data-i18n-html="mbar.price"><b>₩29,900</b> <s>₩49,900</s></span><br><span data-i18n="mbar.t">번들 · 한 번 결제 · 100명 한정</span></div>
+  <div class="m-bar-info"><span data-i18n-html="mbar.price"><b>₩49,900</b> <small>(따로 사면 ₩52,800)</small></span><br><span data-i18n="mbar.t">번들 · 한 번 결제 · 100명 한정</span></div>
   <a class="m-bar-btn" id="m-buy" href="#pricing" data-i18n="mbar.buy">바로 결제 →</a>
 </div>
 
@@ -431,13 +413,13 @@
 (function(){
   var KEY = "chuverleaf:hp-lang";
   var EN = {
-    "hero.sticker": '50% OFF<s>$29.99</s>',
-    "price.c1.amt": '$14.99 <small>USD</small>', "price.c1.was": "$29.99",
-    "price.c2.amt": '$22.99 <small>USD</small>',
-    "price.c3.amt": '$29.99 <small>USD</small>', "price.c3.was": "$52.98",
-    "mbar.price": '<b>$29.99</b> <s>$52.98</s>',
+    "hero.sticker": 'Only<b style=\"display:block;font-weight:600;opacity:.85;font-size:12px\">100 seats</b>',
+    "price.c1.amt": '₩29,900 <small>KRW</small>', "price.c1.off": "100 seats only",
+    "price.c2.amt": '₩22,900 <small>KRW</small>',
+    "price.c3.amt": '₩49,900 <small>KRW</small>', "price.c3.was": "₩52,800 if bought separately",
+    "mbar.price": '<b>₩49,900</b> <small>(₩52,800 separately)</small>',
     "pay.card": "💳 Pay by card", "pay.bank": "🏦 Bank transfer (KRW, Korea only)",
-    "pay.cardBuy": "💳 Pay by card — $14.99", "pay.bankBuy": "🏦 Bank transfer (KRW, Korea only)",
+    "pay.cardBuy": "💳 Pay by card — ₩29,900", "pay.bankBuy": "🏦 Bank transfer (KRW, Korea only)",
     "price.tleft": "⚡ Seats left", "mbar.t": "bundle · pay once · 100 seats only", "mbar.buy": "Buy now →",
     "mq.1": "📄 Live LaTeX compile", "mq.2": "📝 HWP·Word·PPT preview",
     "mq.3": "📊 Excel formats & formulas 100% kept", "mq.4": "🤖 Claude·Codex AI panel",
@@ -458,7 +440,7 @@
     "cards.hint": "Tap a card to enlarge · swipe sideways · 10 cards ·", "cards.ig": "See it on Instagram 📸",
     "footer.devig": "Developer @chu___chuuuuu",
     "_title": "chuverleaf — Can document work really be this fast? Local LaTeX·Word·Hangul·PPT·Excel live preview + AI · 100 seats only",
-    "nav.features":"Features", "nav.bundle":"1:1 Coaching", "nav.reviews":"Reviews", "faq":"FAQ", "nav.buy":"$14.99 · 100 seats 🍃",
+    "nav.features":"Features", "nav.bundle":"1:1 Coaching", "nav.reviews":"Reviews", "faq":"FAQ", "nav.buy":"₩29,900 · 100 seats 🍃",
     "hero.wedge":"⚡ Save → preview in 0.5s",
     "hero.h1":"Can document work<br>really be <span class=\"grad\">this fast?</span>",
     "hero.lede":"Hangul, Word, LaTeX, Excel + AI on one screen. Fix it right on your PC — save, and see it instantly.",
@@ -469,7 +451,7 @@
     "hero.cdNote":"🎫 Only the <b>first 100</b> VIP beta testers get <b>lifetime use</b> — whatever changes later, what you buy now stays yours",
     "hero.nosub":"<span class=\"nosub\">✅ Not a subscription</span> <b>Pay once</b> and you're done — no monthly fee, no auto-renewal, free updates.",
     "price.nosub":"✅ Not a subscription · pay once",
-    "hero.ctaBuy":"Start now for $14.99 →", "hero.ctaWhy":"Explore features",
+    "hero.ctaBuy":"Start now for ₩29,900 →", "hero.ctaWhy":"Explore features",
     "hero.trust":"✓ Not a subscription · pay once · ✓ Local-only · ✓ Hangul·Word·PPT·Excel·LaTeX · ✓ AI panel · ✓ 100 seats · lifetime use",
     "feat.latex.h":"📄 Live LaTeX",
     "feat.latex.p":"Auto-compiles and previews the moment you save. Korean docs auto-pick xelatex; click an error to jump to its line.",
@@ -530,8 +512,8 @@
     "price.c2.l2":"📄 We work on <b>the document you're writing now</b> — paper, proposal, report",
     "price.c2.l3":"⚡ <b>60 minutes, essentials only</b> — no five-hour course to sit through",
     "price.c2.l4":"💬 Keep asking questions after the session",
-    "price.c3.badge":"BEST · includes 1:1 coaching", "price.c3.h":"Program + 1:1 AI coaching", "price.c3.off":"Limited price",
-    "price.c3.tag":"<b class=\"grad\">The coaching is effectively $15</b> — tool + knowing how to use it = real change.",
+    "price.c3.badge":"BEST · includes 1:1 coaching", "price.c3.h":"Program + 1:1 AI coaching",
+    "price.c3.tag":"<b class=\"grad\">The coaching is effectively ₩20,000</b> — tool + knowing how to use it = real change.",
     "price.c3.l1":"All program features + lifetime use (one payment)",
     "price.c3.l2":"🎥 <b>60-min 1:1 coaching</b> — online or in person",
     "price.c3.l3":"📄 <b>Straight into your own document</b> — paper, proposal, report",
@@ -557,7 +539,7 @@
     "faq.q3":"Is it a subscription? Will I be charged monthly?",
     "faq.a3":"<b>No — it is not a subscription.</b> You pay once and that's it: no monthly fee, no auto-renewal. The first 100 (VIP beta testers) get <b>lifetime use</b> of the chuverleaf sold today (1.x), with fix updates still free. When the subscription edition, <b>chuverleaf 2</b>, launches in early 2027 (or once the 100 seats are gone, whichever comes first) this lifetime edition stops being sold, but earlier buyers are unaffected: chuverleaf 2 is a separate product, so your copy never turns into one and no subscription appears. The AI services themselves (Claude, ChatGPT, Gemini) are billed by your own accounts, separately from chuverleaf — we never charge for AI usage.",
     "faq.q4":"Payment & refunds?",
-    "faq.a4":"Prices are in USD for international customers (Korean customers see fixed KRW pricing). For refunds, see our <a href=\"refund.html\">refund policy</a>.",
+    "faq.a4":"All prices are fixed in KRW (program ₩29,900), the same for card and bank transfer. For refunds, see our <a href=\"refund.html\">refund policy</a>.",
     "footer.refund":"Refund policy", "footer.privacy":"Privacy policy", "footer.terms":"Terms (EULA)", "footer.contact":"Contact"
   };
   var nodes = document.querySelectorAll("[data-i18n],[data-i18n-html],[data-i18n-ph],[data-i18n-title]");
@@ -613,8 +595,7 @@
       program: "https://buy.polar.sh/polar_cl_d8glcaReDdq3kPh4gSDKCuE9Lop6D1GkDboDA1h4GGx"
     },
     betaLimit: 100,       // VIP 베타테스터 정원 — #seats data-limit 과 함께 관리 (둘 다 바꿔야 함)
-    userCount: 24,        // 수동 폴백 — countUrl 로딩 실패 시 사용
-                          // (2026-09-04: 계좌이체 23 + Polar 카드 1 = 24)
+    // 주문 수는 시트에서만 읽는다 — 읽기 전엔 '--', 못 읽으면 숫자를 감춘다.
     countUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vR9YKUnIOM5k0OUe8N9p0qYCeWQ4IsmJYABcICcZ2Z6Bsg6Pay5iyVk2oh147HXVb4zYgIfDBKTlASB/pub?gid=1651731350&single=true&output=csv",  // Count 탭 B2 자동 집계
     reviewFormUrl: "",    // (대체) 외부 후기폼 링크 — reviewSubmit 미설정 시 버튼이 이 링크로
     reviewsCsvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vSRbj-N2w65vnBmoIEZvM0beOdVh5K7S9pF5yZbc6HnQlJm38NaG0wj_xUV9oa2jDJ2ndZ5O9RsHeeo/pub?gid=829908814&single=true&output=csv",    // '공개후기' 탭 웹게시 CSV (이메일 없음 검증됨 2026-06-07)
@@ -667,7 +648,7 @@
     });
     // 통합 버튼은 **프로그램 단품**(Polar 로 팔 수 있는 유일한 상품)으로 보낸다.
     // 예전에는 번들 체크아웃이었는데, 번들에 코칭이 들어 있어 Polar 로 결제할 수 없다.
-    // 국내(한국어)에서는 계좌이체가 ₩8,000 싸므로 주문서로 보내고, 계좌이체를 쓸 수 없는
+    // 국내(한국어)에서는 계좌이체 주문서로 보내고(카드와 같은 가격), 계좌이체를 쓸 수 없는
     // 영어 모드에서만 Polar 카드결제로 보낸다. 언어를 바꾸면 링크도 따라 바뀌어야 한다.
     var buyAllHref = function(isEn){
       var url = isEn ? (C.polar && C.polar.program) : C.formUrl;
@@ -687,7 +668,7 @@
     if (langSelPay) { markEn(); langSelPay.addEventListener("change", markEn); }
     var uc=document.getElementById("usercount");
     if(uc){
-      var fallback=parseInt(C.userCount,10)||0;
+      var fallback=0;   // 폴백 숫자 없음(12/23) — 못 읽으면 문구를 감춘다
       var show=function(n){
         if(n>0){
           var tmpl = (window.__hpT ? window.__hpT("👥 {n}명이 chuverleaf와 함께 앞서나가는 중", "uc.count") : "👥 {n}명이 chuverleaf와 함께 앞서나가는 중");
@@ -723,9 +704,10 @@
         meta = document.getElementById('seat-meta'),
         note = document.querySelector('.cd-note'),
         c2   = document.getElementById('cd2');
-    var taken = parseInt(C.userCount,10) || 0;
+    var taken = null;   // 시트에서 읽기 전엔 숫자를 그리지 않는다(12/23)
     function hpt(ko,k){ return window.__hpT ? window.__hpT(ko,k) : ko; }
     function render(){
+      if(taken === null){ if(nE) nE.textContent='--'; if(c2) c2.textContent='--'; if(meta) meta.textContent=''; return; }
       var t = Math.max(0, Math.min(LIMIT, taken)), left = LIMIT - t;
       if(nE) nE.textContent = left;
       if(c2) c2.textContent = left;
@@ -738,8 +720,8 @@
     render();
     if(C.countUrl){
       fetch(C.countUrl, {cache:"no-store"}).then(function(r){ return r.text(); })
-        .then(function(t){ taken = window.__chuCount(t) || taken; render(); })
-        .catch(function(){ /* 폴백값 유지 */ });
+        .then(function(t){ var n = window.__chuCount(t); if(n > 0){ taken = n; render(); } })
+        .catch(function(){ /* 숫자 없이 '--' 유지 */ });
     }
     var ls = document.getElementById('lang-select-hp');
     if(ls) ls.addEventListener('change', render);
@@ -820,25 +802,6 @@
     var sel=document.getElementById('lang-select-hp');
     if(sel) sel.addEventListener('change', function(){ var k=cur; build(); go(k,true); if(lb && !lb.hidden){ lbImg.src=src(k); } });
     build();
-  })();
-</script>
-
-<script>
-  // ===== 오늘 환율로 USD→KRW 자동 표시 (히어로 + 가격카드) =====
-  (function(){
-    var els = document.querySelectorAll('[data-usd]'); if(!els.length) return;
-    var BUFFER = 1.0;
-    fetch('https://open.er-api.com/v6/latest/USD')
-      .then(function(r){ return r.json(); })
-      .then(function(d){
-        var rate = d && d.rates && d.rates.KRW; if(!rate) return;
-        els.forEach(function(el){
-          var usd = parseFloat(el.getAttribute('data-usd'));
-          var krw = Math.round(usd * rate * BUFFER / 100) * 100;
-          el.textContent = '≈ ' + krw.toLocaleString('ko-KR') + '원';
-        });
-      })
-      .catch(function(){});
   })();
 </script>
 
